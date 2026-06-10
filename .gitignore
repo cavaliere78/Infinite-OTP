@@ -1,0 +1,18 @@
+# Binaries
+iotp_C/iotp.exe
+*.exe
+*.o
+*.obj
+
+# Data & State (Sensitive/Temporary)
+dynamic_shared.dat
+state_dynamic.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS
+.DS_Store
+Thumbs.db
