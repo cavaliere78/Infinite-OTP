@@ -1,8 +1,9 @@
-# Binaries
-iotp_C/iotp.exe
-*.exe
+# Binaries (General)
 *.o
 *.obj
+
+# Specific executable allowed by user
+!iotp_C/iotp.exe
 
 # Data & State (Sensitive/Temporary)
 dynamic_shared.dat
